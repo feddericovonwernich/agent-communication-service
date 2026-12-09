@@ -1,7 +1,7 @@
 ---
 entity: request-intake
 version: 1.1
-status: Ready
+status: Confirmed
 tags: [tickets-system, intake]
 projectKey: ACS
 created: 2026-12-09
