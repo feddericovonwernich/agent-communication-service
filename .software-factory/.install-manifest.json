@@ -1,0 +1,268 @@
+{
+  "files": {
+    ".omp/skills/analyzing-factory-telemetry": {
+      "target": "../../.software-factory/skills/software-development/analyzing-factory-telemetry"
+    },
+    ".omp/skills/development-log-maintenance": {
+      "target": "../../.software-factory/skills/software-development/development-log-maintenance"
+    },
+    ".omp/skills/git-workspace-delivery": {
+      "target": "../../.software-factory/skills/software-development/git-workspace-delivery"
+    },
+    ".omp/skills/project-architecture-design": {
+      "target": "../../.software-factory/skills/software-development/project-architecture-design"
+    },
+    ".omp/skills/project-workspace-bootstrap": {
+      "target": "../../.software-factory/skills/software-development/project-workspace-bootstrap"
+    },
+    ".omp/skills/sdlc-herdr-orchestrator": {
+      "target": "../../.software-factory/skills/software-development/sdlc-herdr-orchestrator"
+    },
+    ".omp/skills/sdlc-orchestrator": {
+      "target": "../../.software-factory/skills/software-development/sdlc-orchestrator"
+    },
+    ".omp/skills/socratic-requirements-intake": {
+      "target": "../../.software-factory/skills/software-development/socratic-requirements-intake"
+    },
+    ".omp/skills/software-factory-orchestrator": {
+      "target": "../../.software-factory/skills/software-development/software-factory-orchestrator"
+    },
+    ".software-factory/bin/factory-models.json": {
+      "mode": 436,
+      "sha256": "1a60423a501f1f4b16c874a07545f3b1bfef121e3b8fb514509c24c799930f5a"
+    },
+    ".software-factory/bin/factory-run-layout": {
+      "mode": 509,
+      "sha256": "e4cdc98b9fafd17f116cc18437cc35ce3bc42c7690750e792f68333833b7d0fc"
+    },
+    ".software-factory/bin/install-software-factory": {
+      "mode": 509,
+      "sha256": "0875bff679b62b666f1762673e30a6626ab4b60ddbb358b58a71821ebd2f9978"
+    },
+    ".software-factory/bin/software-factory-omp": {
+      "mode": 509,
+      "sha256": "a8acc159cc6dd9686f13106aee83d95a896f1b9ede0896cb362fea397cc33482"
+    },
+    ".software-factory/bin/software-factory-omp-telemetry.yml": {
+      "mode": 436,
+      "sha256": "3263dd2d77be62c6fbd930e0389f2a27b559cf2b40ba6f8058a8c234661d6399"
+    },
+    ".software-factory/bin/start-software-factory": {
+      "mode": 509,
+      "sha256": "ec4b5ab1150a1cd89e36da25233b06d8b121886b3c6fca209f87d3ab88eac228"
+    },
+    ".software-factory/deploy/langfuse/compose.yml": {
+      "mode": 436,
+      "sha256": "f7707504390356a71e3a42ce3dabbbba458fa4d0b7ab4404b09b539687247325"
+    },
+    ".software-factory/extensions/factory-trace/access.ts": {
+      "mode": 436,
+      "sha256": "945b39f27ee0a9f29419b2ada3d8efbd58405a2f760b7fd3747e2cf9c64787d9"
+    },
+    ".software-factory/extensions/factory-trace/bun.lock": {
+      "mode": 436,
+      "sha256": "7c41aeafe30dc8ae3c989fb05cf592786ce06b2aba69eeaa3f7b392948934b33"
+    },
+    ".software-factory/extensions/factory-trace/continuation.test.ts": {
+      "mode": 436,
+      "sha256": "67bfbca23dc3310b6fdce5291f6622064bf72fd568e722b46ab19ec6bf92a451"
+    },
+    ".software-factory/extensions/factory-trace/continuation.ts": {
+      "mode": 436,
+      "sha256": "c93656a1ce6c5a4f972bda0f526ae1d6bb78d9713e3789118b4422db77780b6e"
+    },
+    ".software-factory/extensions/factory-trace/index.ts": {
+      "mode": 436,
+      "sha256": "b6a56207b45eecabfea7494d0d2d546abcbe5a3c03ef27bf2df8cd49c651c2b8"
+    },
+    ".software-factory/extensions/factory-trace/package.json": {
+      "mode": 436,
+      "sha256": "7ae83be717f4b2f8f45b69e29a46da50ae7a65632e07c1f0d30f1b0c43993138"
+    },
+    ".software-factory/extensions/factory-trace/records.test.ts": {
+      "mode": 436,
+      "sha256": "a3cebe518cbdc9203ba08fdc0ed2eb8cc47a3ba4732647d100c35a17564717c9"
+    },
+    ".software-factory/extensions/factory-trace/records.ts": {
+      "mode": 436,
+      "sha256": "0f1e3ea8c4206df6b70d2ea2d989d98c1589967e8a3fb81a7d79f9c8faae6570"
+    },
+    ".software-factory/extensions/factory-trace/report.test.ts": {
+      "mode": 436,
+      "sha256": "70a9ea7a758126e133def72edc0e6bd55ea5a0d64b689ea2ecdf8e048a394869"
+    },
+    ".software-factory/extensions/factory-trace/report.ts": {
+      "mode": 436,
+      "sha256": "ed9071ca6d42050a949e3e6c60bc1c9b500fccbf7804e277b484d0c7c6070515"
+    },
+    ".software-factory/extensions/factory-trace/ticket.test.ts": {
+      "mode": 436,
+      "sha256": "db2e39c34f01f661ccc13beeabfdd90704e4b8041b60f2d85efaf70f44deac40"
+    },
+    ".software-factory/extensions/factory-trace/worker.test.ts": {
+      "mode": 436,
+      "sha256": "97d0d5c79e7bd8d59ca1659809c286e26e829eb01626a89687315c4b3e8d1c9c"
+    },
+    ".software-factory/skills/software-development/analyzing-factory-telemetry/SKILL.md": {
+      "mode": 436,
+      "sha256": "09ede88abc3e1abd22fb610f7380ffced7f2893cd78810ecc241916fd1883506"
+    },
+    ".software-factory/skills/software-development/development-log-maintenance/SKILL.md": {
+      "mode": 436,
+      "sha256": "8e332119ab681579f9be49dfd3d2f57d69c50510b5c45822e667efe68ffe6fb9"
+    },
+    ".software-factory/skills/software-development/git-workspace-delivery/SKILL.md": {
+      "mode": 436,
+      "sha256": "2f1515180c1041e2aba4db7fa8738c62febb2d00412d4f9cf68f16426ff4e68f"
+    },
+    ".software-factory/skills/software-development/project-architecture-design/SKILL.md": {
+      "mode": 436,
+      "sha256": "eab332b5596b70ee6ddb1a733a43c2a1d6cf94a29f2d0283b5b2c8d14149f26c"
+    },
+    ".software-factory/skills/software-development/project-architecture-design/references/templates/adr.template.md": {
+      "mode": 436,
+      "sha256": "156f1fcbb40e2c14e37d9031310ae3c4464c0088eb08922df56e17e02655d121"
+    },
+    ".software-factory/skills/software-development/project-architecture-design/references/templates/flow-doc.template.md": {
+      "mode": 436,
+      "sha256": "a9d406c501cf6f4fbc9fd090664d04ece91c20967d9c3ff4f42993d945d95829"
+    },
+    ".software-factory/skills/software-development/project-architecture-design/references/templates/interface-contract.template.md": {
+      "mode": 436,
+      "sha256": "5d81ecd87efae96b310b699392576801706be9b32fc047ce4298d0f841444dd9"
+    },
+    ".software-factory/skills/software-development/project-architecture-design/references/templates/module-readme.template.md": {
+      "mode": 436,
+      "sha256": "20881f8fb8a8a3bf8cb815ee30a87cd4bd759dd9cbdbcc73cbcc81433a9789ce"
+    },
+    ".software-factory/skills/software-development/project-architecture-design/references/templates/project-architecture-overview.template.md": {
+      "mode": 436,
+      "sha256": "53650ae67cbfff3799d9ca21d7b8276c2f8ccc831dec927c65ce130aacc07f83"
+    },
+    ".software-factory/skills/software-development/project-architecture-design/references/templates/ticket-architecture-references.template.md": {
+      "mode": 436,
+      "sha256": "2f7874dbba7f480c5678ed15fae995d220fd99ec7de0c8879b8e94fef997d7e6"
+    },
+    ".software-factory/skills/software-development/project-workspace-bootstrap/SKILL.md": {
+      "mode": 436,
+      "sha256": "08bef09441e3fd431028a0d2f14e4feb13960e2f7564d3b2c97886faa1f211a7"
+    },
+    ".software-factory/skills/software-development/sdlc-herdr-orchestrator/SKILL.md": {
+      "mode": 436,
+      "sha256": "b3603a751228601646bbc91a1715cdbb04c4ad0c7d99e1ded11b05ffcd961e26"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/SKILL.md": {
+      "mode": 436,
+      "sha256": "10d2b696f58cb6e8376b6e18a9cbe25d6885f10f35c3263f606f73ab51aa2097"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/references/decisions.md": {
+      "mode": 436,
+      "sha256": "f8e178170070126958b5e6a4e17d6bcb5274e855780d18e79502404e8081fdf8"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/references/fix-agent-prompts.md": {
+      "mode": 436,
+      "sha256": "6645e959dbb4b73c1137776063a7e31985b83a3aa34843576e502e65359d8110"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/references/reviewer-prompts.md": {
+      "mode": 436,
+      "sha256": "7a741e179ea6e3b332644a646383cc510dc92d4900e6945e2901715a0f5ddf1d"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/references/run-layout.md": {
+      "mode": 436,
+      "sha256": "614bb151a4af84bdc907c32925ed8fa7138a9334613ed6023711109a225c3bfe"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/references/skill-verification-checklist.md": {
+      "mode": 436,
+      "sha256": "f930acddfd921b45b92098bb71cb2f83b3705711304ac018b958e4a104d81503"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/references/telemetry.md": {
+      "mode": 436,
+      "sha256": "410b7d7d51dfee5a301d0e2ba9e863a09901afc6bc62c782d99bd6dd53162d8a"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/references/tickets-system-integration.md": {
+      "mode": 436,
+      "sha256": "60995e21e88bcfcf0738c841d3c06d5db8e029bc93f001ec79176981ed68aa25"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/references/worked-example.md": {
+      "mode": 436,
+      "sha256": "f982f48e3b96be1dfcd4798d38549c9e94323ed562ce86912ea4af5f7dcedd7e"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/templates/agent-dispatch.md": {
+      "mode": 436,
+      "sha256": "fc2b282737df1653258faa40894febaba7fde4c3178a2145ad8af5719ed1aeb6"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/templates/agent-outcome.md": {
+      "mode": 436,
+      "sha256": "db6b3c5d54ec09df4609860c45e37db453dc3700573c18da25108b3ec01048a1"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/templates/final-verification-report.md": {
+      "mode": 436,
+      "sha256": "83f5ea9405afbe7573aa7698b67a498384b41d30c2441dd42a6dd6b6fefed995"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/templates/orchestration-brief.md": {
+      "mode": 436,
+      "sha256": "9956d55178a869b887d37b94a823a8a49ee21fd2be3301fcea783d758c64c89b"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/templates/review-verdict.md": {
+      "mode": 436,
+      "sha256": "58f6c1d2df543816060522b09278019b4bfc1b6bc0940aa785e25972f972cecb"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/templates/round.md": {
+      "mode": 436,
+      "sha256": "95a9723a3aa1528e93413176655940630bc0fb8ae6b0e631c829e0d54650697e"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/templates/test-matrix.md": {
+      "mode": 436,
+      "sha256": "5c37b41e611721925537a23a36f8c9ee86f5635ae1460e9dc0a900e0c7ed1c99"
+    },
+    ".software-factory/skills/software-development/sdlc-orchestrator/workflow.md": {
+      "mode": 436,
+      "sha256": "34f9c66c3e56abb107fc4873ef18fd5e245e010b213ed29a09e5451b987dabce"
+    },
+    ".software-factory/skills/software-development/socratic-requirements-intake/SKILL.md": {
+      "mode": 436,
+      "sha256": "8900708d549eda83e7265a3c5718fb33740c403fc7ca18254ddb3200c8362f10"
+    },
+    ".software-factory/skills/software-development/socratic-requirements-intake/references/application-lifecycle-policy.md": {
+      "mode": 436,
+      "sha256": "05344d960c71391b3adee89b7cb130e1a19eacb572cf1b06c20dfe35e49d6e96"
+    },
+    ".software-factory/skills/software-development/software-factory-orchestrator/SKILL.md": {
+      "mode": 436,
+      "sha256": "a54568d7c47c8892696d94d9d8de2d12127bbb2d76245ec870d38dfe37d91072"
+    },
+    "obsidian-vault/docs/PROJECT-DOCS-GUIDE.md": {
+      "mode": 436,
+      "sha256": "a7d4c8b9b9c8f02620e81312821f8f348a586252284771ae5b39338138b19714"
+    },
+    "obsidian-vault/tickets-system/OBSIDIAN-USAGE.md": {
+      "mode": 436,
+      "sha256": "c64402ed72b1d602b2d2dbf10f80529379f463101299cec75061ac2f7bdfb168"
+    },
+    "obsidian-vault/tickets-system/REQUIREMENTS-CONSTITUTION.md": {
+      "mode": 436,
+      "sha256": "2538f920ec48b93e550be2db2f0b9825cea209335f54113f695f209680749023"
+    },
+    "obsidian-vault/tickets-system/TICKETS-CONSTITUTION.md": {
+      "mode": 436,
+      "sha256": "72a29f8fec16f1404c13c19f103be88e437fe9d3e249ad2e6ff2aa69a68fc50f"
+    },
+    "obsidian-vault/tickets-system/templates/epic-template.md": {
+      "mode": 436,
+      "sha256": "5b9e5362a53d128096f7dba443a3ba062f233376709d21917c4d851a7daa00d5"
+    },
+    "obsidian-vault/tickets-system/templates/process-improvement-template.md": {
+      "mode": 436,
+      "sha256": "c6bfdfcfed56e782009a6a0bc20cfbabbb1673ff04098c99896c37711e7a147b"
+    },
+    "obsidian-vault/tickets-system/templates/request-intake-template.md": {
+      "mode": 436,
+      "sha256": "5ee2a1fe172443829a7bf401cbfc0d2b3bcb438892f52aaf72d4fd23c873e1ec"
+    },
+    "obsidian-vault/tickets-system/templates/ticket-template.md": {
+      "mode": 436,
+      "sha256": "898c937652dcf39a1575e1af31eba2d56927967062a5ebee7ed8b9a5eaaf6b0a"
+    }
+  },
+  "version": 1
+}
