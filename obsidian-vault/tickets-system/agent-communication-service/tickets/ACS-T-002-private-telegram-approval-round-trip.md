@@ -27,9 +27,10 @@ As the sole operator, I want to receive a test agent's notification and approve 
 
 - **Delivery and replay owner:** this ticket owns the complete journey and linked Demo contract. No sibling implementation prerequisite; the baseline is a reusable template, not an existing Telegram service. Keep service-specific implementation outside `template/`.
 - **Exposure:** local service and test agent, one private Telegram bot, synthetic data, one harmless task-completion action. No public webhook, real actions, `/status`, or additional channels.
-- **Authorization:** authenticate the agent and the configured Telegram sender and private chat; bind each approval to the requesting agent and exact task. An approval is single-use; denial, expiry, and silence do not authorize completion.
+- **Authorization:** authenticate the agent and the configured Telegram sender and private chat; bind approval to the requesting agent and exact task. An approval is single-use; denial, silence and taps on already-expired requests do not authorize completion.
 - **Push:** use an agent-initiated connection with no agent polling. Persist terminal decisions before delivery; correlate redelivery and agent acknowledgment by stable request identity. Keep Telegram details out of the agent-facing contract.
 - **Evidence:** controlled checks cover the decision transitions and delivery failures. Run the actual private Telegram replay on the delivery revision and capture the observed result separately. A bot token and access to the authorized private chat are replay prerequisites, not included in Git.
+- **Deferred:** Exact expiry when the deadline passes while a decision waits on a database lock belongs to ACS-T-003 and is not a demo dependency. This private POC runs one local service and one test agent with isolated state and synthetic effects only. No real actions or reliance on a hard deadline under contention.
 
 ## Acceptance Criteria
 
@@ -50,8 +51,8 @@ Feature: Private Telegram approval round trip
     Then the agent receives the denial and leaves the task incomplete
 
   Scenario: Invalid input cannot authorize completion
-    Given a pending request, an expired request and an already decided request
-    When unauthorized input targets the pending request and an operator taps the expired or already decided request
+    Given a pending request, a request that expired before callback processing, and an already decided request
+    When unauthorized input targets the pending request and the operator taps the already-expired or already-decided request
     Then no new authorization is recorded and no new task completion occurs
 
   Scenario: Reconnect after a decision

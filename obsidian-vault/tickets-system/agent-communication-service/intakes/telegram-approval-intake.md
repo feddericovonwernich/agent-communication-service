@@ -23,11 +23,12 @@ Project Note: [[tickets-system/agent-communication-service/project|Agent Communi
 
 - Asked whether the local approval-first demo was the first delivery, with `/status` in the next increment.
 - Owner: “Yes, let's start with the local approval demo and leave /status for the next increment.”
+- Scope amendment: The owner directed that expiry under database contention be handled later, then said, “Now update the scope of ACS-T-002 and resume the orchestrator.” The amendment applies only to that contention case; it does not expand exposure or authorize live replay.
 
 ## System Understanding and Requirement Atoms
 
 1. The authenticated test agent sends a plain notification to the operator's private Telegram chat. The message identifies the agent.
-2. The test agent asks permission to mark a specific test task complete. The operator can approve or deny through Telegram. Only a valid approval permits the action; denial, expiry, silence, duplicate taps, and unauthorized input never authorize an action.
+2. The test agent asks permission to mark a specific synthetic task complete. Denial, silence, duplicate taps, unauthorized input, and a tap on a request already expired before callback processing do not authorize completion. A request whose deadline passes while its decision waits for a database lock is deferred to ACS-T-003.
 3. The service pushes the correlated decision to the intended agent over the agent's authenticated connection. A decision recorded while the agent is disconnected is delivered on reconnect without applying the action twice.
 4. The agent-facing contract does not contain Telegram-specific fields. Telegram is the only channel in this increment. `/status` belongs to the next increment; additional channels, real actions, production data, and public deployment are excluded.
 
@@ -40,7 +41,8 @@ Project Note: [[tickets-system/agent-communication-service/project|Agent Communi
 
 - **Actor and result:** The operator taps Approve and observes the test agent mark the task complete and acknowledge the result.
 - **Target and exposure:** Local service and test agent, one private Telegram bot, synthetic data and harmless local effects only.
-- **Replay:** Start the local service and agent and see a plain notification. Approve a request and observe completion. Repeat with Deny and verify no completion. Exercise expired and duplicate taps and unauthorized input. Make a decision during disconnect, reconnect the same agent, and verify that it applies the decision at most once.
+- **Operating limit:** Run only one local service and one test agent with isolated state. Do not use this POC for real actions or wherever expiry must remain exact under database contention. That guarantee is a prerequisite for any such expansion, not for this private synthetic demo.
+- **Replay:** Start the local service and agent and see a plain notification. Approve a request and observe completion. Repeat with Deny and verify no completion. Exercise a tap on an already-expired request, a duplicate tap, and unauthorized input. Make a decision during disconnect, reconnect the same agent, and verify it applies the decision at most once.
 - **Decision and checkpoint:** On the first delivery workday, show the real replay or report what blocked it and the smallest safe rescope. Use the result to decide whether to proceed to `/status`.
 - **Replay owner:** [[ACS-T-002-private-telegram-approval-round-trip]].
 
@@ -49,7 +51,7 @@ Project Note: [[tickets-system/agent-communication-service/project|Agent Communi
 - **Epic:** [[ACS-E-001-agent-communication-channels]]. Use Epic-Linked traceability because the feature introduces an authorization boundary for agent actions.
 - **Delivery ticket:** [[ACS-T-002-private-telegram-approval-round-trip]]. Owns notifications, approval authorization and persistence, push delivery, and the integrated replay. No separate implementation tickets for its layers.
 - **Happy path:** Given a pending request from the authenticated test agent, when the authorized operator taps Approve, then the agent marks that task complete and acknowledges it once.
-- **Failure/constraint:** Given an already decided or expired request, when a button is tapped again, then no new decision or action occurs. Given an offline agent, when the operator decides and the intended agent reconnects, then it receives the saved decision and does not apply it twice.
+- **Failure/constraint:** A tap after a request is already expired or decided creates no new authorization. An offline agent receives the saved decision on reconnect without applying it twice. Expiry during a database-lock wait is owned separately by ACS-T-003.
 - `/status` has no delivery ticket in this increment.
 
 ## Readiness for Decomposition
