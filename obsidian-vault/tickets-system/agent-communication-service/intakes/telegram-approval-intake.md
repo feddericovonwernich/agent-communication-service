@@ -24,6 +24,7 @@ Project Note: [[tickets-system/agent-communication-service/project|Agent Communi
 - Asked whether the local approval-first demo was the first delivery, with `/status` in the next increment.
 - Owner: “Yes, let's start with the local approval demo and leave /status for the next increment.”
 - Scope amendment: The owner directed that expiry under database contention be handled later, then said, “Now update the scope of ACS-T-002 and resume the orchestrator.” The amendment applies only to that contention case; it does not expand exposure or authorize live replay.
+- Private trial amendment: The owner confirmed, “Yes, let's narrow the scope, defer restart and failure recovery, and try it with my Telegram bot.” Live replay is authorized only on the exact candidate after the remaining safeguards pass review and the owner's dedicated private bot and chat are verified.
 
 ## System Understanding and Requirement Atoms
 
@@ -42,6 +43,7 @@ Project Note: [[tickets-system/agent-communication-service/project|Agent Communi
 - **Actor and result:** The operator taps Approve and observes the test agent mark the task complete and acknowledge the result.
 - **Target and exposure:** Local service and test agent, one private Telegram bot, synthetic data and harmless local effects only.
 - **Operating limit:** Run only one local service and one test agent with isolated state. Do not use this POC for real actions or wherever expiry must remain exact under database contention. That guarantee is a prerequisite for any such expansion, not for this private synthetic demo.
+- **Failure boundary:** Run one synthetic task at a time. Keep ordinary agent disconnect and reconnect in scope, with the service and agent processes and dependencies still running. Defer process restart and recovery from transport or dependency failures to [[ACS-T-005-verify-approval-recovery-after-restarts-and-dependency-failures]]. If a process or dependency fails, stop the trial and reconcile the outstanding request, recorded decision, and task outcome before retrying; do not rely on automatic recovery.
 - **Replay:** Start the local service and agent and see a plain notification. Approve a request and observe completion. Repeat with Deny and verify no completion. Exercise a tap on an already-expired request, a duplicate tap, and unauthorized input. Make a decision during disconnect, reconnect the same agent, and verify it applies the decision at most once.
 - **Decision and checkpoint:** On the first delivery workday, show the real replay or report what blocked it and the smallest safe rescope. Use the result to decide whether to proceed to `/status`.
 - **Replay owner:** [[ACS-T-002-private-telegram-approval-round-trip]].
