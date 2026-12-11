@@ -1,7 +1,7 @@
 ---
 entity: ticket
 version: 1.0
-status: Draft
+status: Ready
 type: Enhancement
 queue: process-improvement
 tags: [tickets-system, ticket, process-improvement]
@@ -64,3 +64,14 @@ Feature: Evidence sequencing for new executable boundaries
 - Observation: Isolated dependency readiness was demonstrated, and the existing service passed its approval tests. The new private-trial launcher did not yet exist. Preflight expected the actual launcher, while the staged test-first gate required a failing assertion before writing it. Both reviewers rejected counting absent setup or unrelated passing tests as behavioral evidence.
 - Impact: The proposed launcher-first sequence stalled. Reusing ordinary startup would change existing service-only callers and was rejected. No launcher implementation or live replay occurred during those rounds.
 - Affected instructions: Shared SDLC Workflow, "Execution boundary check" and "Staged test-first gates". Preserve the distinction between setup and behavior; require a concrete verification route for a new boundary before repeating authoring or review.
+
+## Definition of Ready
+
+- [x] Linked intake records explicit human confirmation of the product-agnostic rule and the offline demo contract. Exact intake and proposal verified on planning `main` at `cedea212ae9734c4179a66fe4a07e1681ff3a5de`.
+- [x] User story names the actor, behavior and outcome; constraints preserve independent review, real executable verification and safety gates.
+- [x] Acceptance includes a genuinely new boundary, an observable regression, and a setup failure that must not qualify.
+- [x] Standalone traceability, local success criterion and blank `epic:` are consistent. Retained sanitized evidence names the observed workflow issue.
+- [x] ACS-PI-006 owns the workflow rule and offline rehearsal. ACS-PI-004 owns lifecycle triage; ACS-PI-007 and ACS-PI-008 own numbering; ACS-PI-009 owns artifact provenance; ACS-T-002 owns product delivery. No sibling implementation prerequisite.
+- [x] Upstream `feddericovonwernich/software-development-skills` at `2bf06716991bfce39e057ae4cc7d08b33968624c` has the existing RED and setup-evidence rules in `skills/software-development/sdlc-orchestrator/workflow.md` and `templates/test-matrix.md`; update the existing owner, not a parallel workflow.
+
+Readiness is not authorization to publish this update or to implement before factory preflight.
