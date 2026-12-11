@@ -11,7 +11,7 @@ ticketTypes:
   PI:
     name: Process Improvement
     level: ticket
-nextTicketNumber: 8
+nextTicketNumber: 10
 ---
 
 ## Application Lifecycle
